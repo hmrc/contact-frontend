@@ -113,7 +113,7 @@ class OneLoginComplaintControllerSpec extends BaseControllerSpec {
       val header: Element    = document.getElementsByClass("govuk-heading-xl").first
 
       header          should not be null
-      header.text() shouldBe "This page can’t be found"
+      header.text() shouldBe "Page not found"
     }
 
     "return Not Found and error HTML for thanks" in {
@@ -126,7 +126,7 @@ class OneLoginComplaintControllerSpec extends BaseControllerSpec {
       val header: Element    = document.getElementsByClass("govuk-heading-xl").first
 
       header          should not be null
-      header.text() shouldBe "This page can’t be found"
+      header.text() shouldBe "Page not found"
     }
 
     "return Not Found and error HTML for submit" in {
@@ -139,7 +139,7 @@ class OneLoginComplaintControllerSpec extends BaseControllerSpec {
       val header: Element    = document.getElementsByClass("govuk-heading-xl").first
 
       header          should not be null
-      header.text() shouldBe "This page can’t be found"
+      header.text() shouldBe "Page not found"
     }
   }
 
